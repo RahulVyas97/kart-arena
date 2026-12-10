@@ -22,18 +22,18 @@
     "wins": 0,
     "losses": 0,
     "peak_total": 1271915.78,
-    "day": "2026-12-04",
+    "day": "2026-12-10",
     "day_start_total": 1271915.78,
     "trades_today": 0,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "RELIANCE.NS": 1326.4000244140625,
-     "TCS.NS": 2543.89990234375,
-     "INFY.NS": 1173.300048828125,
-     "HDFCBANK.NS": 853.1500244140625,
-     "ICICIBANK.NS": 1641.5
+     "RELIANCE.NS": 1304.800048828125,
+     "TCS.NS": 2689.199951171875,
+     "INFY.NS": 1231.0999755859375,
+     "HDFCBANK.NS": 863.0999755859375,
+     "ICICIBANK.NS": 1665.800048828125
     },
     "meta": {}
    },
@@ -137,19 +137,19 @@
     "trades": 5,
     "wins": 0,
     "losses": 0,
-    "peak_total": 1433357.803881228,
-    "day": "2026-12-04",
-    "day_start_total": 1411309.832445681,
+    "peak_total": 1441916.317553103,
+    "day": "2026-12-10",
+    "day_start_total": 1441916.317553103,
     "trades_today": 0,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "RELIANCE.NS": 1326.4000244140625,
-     "TCS.NS": 2543.89990234375,
-     "INFY.NS": 1173.300048828125,
-     "HDFCBANK.NS": 853.1500244140625,
-     "ICICIBANK.NS": 1641.5
+     "RELIANCE.NS": 1304.800048828125,
+     "TCS.NS": 2689.199951171875,
+     "INFY.NS": 1231.0999755859375,
+     "HDFCBANK.NS": 863.0999755859375,
+     "ICICIBANK.NS": 1665.800048828125
     },
     "meta": {
      "bought": true
@@ -266,5 +266,5 @@
   }
  },
  "ai_usage": {},
- "last_tick": "2026-12-09T16:25:26.848199+00:00"
+ "last_tick": "2026-12-10T06:26:03.352171+00:00"
 }
