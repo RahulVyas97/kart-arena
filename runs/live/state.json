@@ -53,18 +53,18 @@
     "wins": 1,
     "losses": 4,
     "peak_total": 10000.0,
-    "day": "2026-12-09",
+    "day": "2026-12-15",
     "day_start_total": 9885.424328241457,
     "trades_today": 0,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AZN.L": 144.86,
-     "SHEL.L": 38.17,
-     "HSBA.L": 12.59199951171875,
-     "ULVR.L": 50.83,
-     "BP.L": 5.755
+     "AZN.L": 141.26,
+     "SHEL.L": 35.125,
+     "HSBA.L": 11.79,
+     "ULVR.L": 51.14,
+     "BP.L": 5.287999877929687
     },
     "meta": {}
    },
@@ -84,18 +84,18 @@
     "wins": 0,
     "losses": 1,
     "peak_total": 13371.49,
-    "day": "2026-12-14",
+    "day": "2026-12-15",
     "day_start_total": 13339.548316650391,
     "trades_today": 0,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AAPL": 333.79998779296875,
-     "MSFT": 432.4100036621094,
-     "NVDA": 125.9749984741211,
-     "AMZN": 254.14999389648438,
-     "GOOGL": 269.1600036621094
+     "AAPL": 333.0400085449219,
+     "MSFT": 432.6000061035156,
+     "NVDA": 122.54000091552734,
+     "AMZN": 256.8599853515625,
+     "GOOGL": 268.1499938964844
     },
     "meta": {}
    }
@@ -192,18 +192,18 @@
     "wins": 0,
     "losses": 0,
     "peak_total": 10088.307674330537,
-    "day": "2026-12-09",
-    "day_start_total": 9957.496569594208,
+    "day": "2026-12-15",
+    "day_start_total": 9501.855600966277,
     "trades_today": 0,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AZN.L": 144.86,
-     "SHEL.L": 38.17,
-     "HSBA.L": 12.59199951171875,
-     "ULVR.L": 50.83,
-     "BP.L": 5.755
+     "AZN.L": 141.26,
+     "SHEL.L": 35.125,
+     "HSBA.L": 11.79,
+     "ULVR.L": 51.14,
+     "BP.L": 5.287999877929687
     },
     "meta": {
      "bought": true
@@ -246,18 +246,18 @@
     "wins": 0,
     "losses": 0,
     "peak_total": 13371.49,
-    "day": "2026-12-14",
-    "day_start_total": 11255.749872998047,
+    "day": "2026-12-15",
+    "day_start_total": 11229.179896191406,
     "trades_today": 0,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AAPL": 333.79998779296875,
-     "MSFT": 432.4100036621094,
-     "NVDA": 125.9749984741211,
-     "AMZN": 254.14999389648438,
-     "GOOGL": 269.1600036621094
+     "AAPL": 333.0400085449219,
+     "MSFT": 432.6000061035156,
+     "NVDA": 122.54000091552734,
+     "AMZN": 256.8599853515625,
+     "GOOGL": 268.1499938964844
     },
     "meta": {
      "bought": true
@@ -266,5 +266,5 @@
   }
  },
  "ai_usage": {},
- "last_tick": "2026-12-14T18:58:16.221307+00:00"
+ "last_tick": "2026-12-15T14:38:35.215505+00:00"
 }
