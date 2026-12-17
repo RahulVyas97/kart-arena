@@ -42,34 +42,38 @@
     "market": "UK",
     "currency": "GBP",
     "start_capital": 10000.0,
-    "cash": 8423.976719616458,
+    "cash": 6945.051500167767,
     "positions": {
      "SHEL.L": {
       "qty": 41,
       "avg_cost": 35.645063625
+     },
+     "BP.L": {
+      "qty": 274,
+      "avg_cost": 5.397537297257996
      }
     },
     "banked": 0.0,
     "times_banked": 0,
-    "fees": 43.75651746545105,
-    "slippage": 7.984789041137695,
+    "fees": 51.1143543781311,
+    "slippage": 8.720205024414062,
     "realized_pnl": -114.57567175854138,
-    "trades": 11,
+    "trades": 12,
     "wins": 1,
     "losses": 4,
     "peak_total": 10000.0,
     "day": "2026-12-17",
     "day_start_total": 9885.424328241457,
-    "trades_today": 1,
+    "trades_today": 2,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
      "AZN.L": 135.22,
-     "SHEL.L": 35.45,
-     "HSBA.L": 11.63800048828125,
-     "ULVR.L": 49.875,
-     "BP.L": 5.347999877929688
+     "SHEL.L": 35.875,
+     "HSBA.L": 11.71800048828125,
+     "ULVR.L": 49.93,
+     "BP.L": 5.367999877929687
     },
     "meta": {}
    },
@@ -78,29 +82,34 @@
     "market": "US",
     "currency": "USD",
     "start_capital": 13371.49,
-    "cash": 13339.548316650391,
-    "positions": {},
+    "cash": 11375.038547210694,
+    "positions": {
+     "AAPL": {
+      "qty": 6,
+      "avg_cost": 327.4182949066162
+     }
+    },
     "banked": 0.0,
     "times_banked": 0,
     "fees": 0.0,
-    "slippage": 1.041719970703125,
+    "slippage": 1.6308961486816407,
     "realized_pnl": -31.94168334960932,
-    "trades": 2,
+    "trades": 3,
     "wins": 0,
     "losses": 1,
     "peak_total": 13371.49,
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "day_start_total": 13339.548316650391,
-    "trades_today": 0,
+    "trades_today": 1,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AAPL": 326.7200012207031,
-     "MSFT": 424.9100036621094,
-     "NVDA": 120.01000213623047,
-     "AMZN": 249.1199951171875,
-     "GOOGL": 263.4949951171875
+     "AAPL": 327.3200988769531,
+     "MSFT": 438.54998779296875,
+     "NVDA": 134.38499450683594,
+     "AMZN": 257.9700012207031,
+     "GOOGL": 277.489990234375
     },
     "meta": {}
    }
@@ -205,10 +214,10 @@
     "status_note": "",
     "last_prices": {
      "AZN.L": 135.22,
-     "SHEL.L": 35.45,
-     "HSBA.L": 11.63800048828125,
-     "ULVR.L": 49.875,
-     "BP.L": 5.347999877929688
+     "SHEL.L": 35.875,
+     "HSBA.L": 11.71800048828125,
+     "ULVR.L": 49.93,
+     "BP.L": 5.367999877929687
     },
     "meta": {
      "bought": true
@@ -251,18 +260,18 @@
     "wins": 0,
     "losses": 0,
     "peak_total": 13371.49,
-    "day": "2026-12-16",
-    "day_start_total": 11001.489954785156,
+    "day": "2026-12-17",
+    "day_start_total": 11446.850489453125,
     "trades_today": 0,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AAPL": 326.7200012207031,
-     "MSFT": 424.9100036621094,
-     "NVDA": 120.01000213623047,
-     "AMZN": 249.1199951171875,
-     "GOOGL": 263.4949951171875
+     "AAPL": 327.3200988769531,
+     "MSFT": 438.54998779296875,
+     "NVDA": 134.38499450683594,
+     "AMZN": 257.9700012207031,
+     "GOOGL": 277.489990234375
     },
     "meta": {
      "bought": true
@@ -271,5 +280,5 @@
   }
  },
  "ai_usage": {},
- "last_tick": "2026-12-17T09:38:37.715010+00:00"
+ "last_tick": "2026-12-17T16:07:28.364267+00:00"
 }
