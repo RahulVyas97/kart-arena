@@ -69,11 +69,11 @@
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AZN.L": 136.78,
-     "SHEL.L": 36.195,
-     "HSBA.L": 11.834000244140626,
-     "ULVR.L": 49.8,
-     "BP.L": 5.4
+     "AZN.L": 136.22,
+     "SHEL.L": 36.63,
+     "HSBA.L": 11.894000244140624,
+     "ULVR.L": 50.02,
+     "BP.L": 5.462999877929687
     },
     "meta": {}
    },
@@ -97,19 +97,19 @@
     "trades": 3,
     "wins": 0,
     "losses": 1,
-    "peak_total": 13371.49,
-    "day": "2026-12-17",
-    "day_start_total": 13339.548316650391,
-    "trades_today": 1,
+    "peak_total": 13387.49856918335,
+    "day": "2026-12-18",
+    "day_start_total": 13387.49856918335,
+    "trades_today": 0,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AAPL": 328.8500061035156,
-     "MSFT": 439.7699890136719,
-     "NVDA": 138.15499877929688,
-     "AMZN": 259.5899963378906,
-     "GOOGL": 280.0
+     "AAPL": 335.4100036621094,
+     "MSFT": 448.6600036621094,
+     "NVDA": 136.6750030517578,
+     "AMZN": 264.8500061035156,
+     "GOOGL": 280.8800048828125
     },
     "meta": {}
    }
@@ -213,11 +213,11 @@
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AZN.L": 136.78,
-     "SHEL.L": 36.195,
-     "HSBA.L": 11.834000244140626,
-     "ULVR.L": 49.8,
-     "BP.L": 5.4
+     "AZN.L": 136.22,
+     "SHEL.L": 36.63,
+     "HSBA.L": 11.894000244140624,
+     "ULVR.L": 50.02,
+     "BP.L": 5.462999877929687
     },
     "meta": {
      "bought": true
@@ -260,18 +260,18 @@
     "wins": 0,
     "losses": 0,
     "peak_total": 13371.49,
-    "day": "2026-12-17",
-    "day_start_total": 11446.850489453125,
+    "day": "2026-12-18",
+    "day_start_total": 11677.43017084961,
     "trades_today": 0,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AAPL": 328.8500061035156,
-     "MSFT": 439.7699890136719,
-     "NVDA": 138.15499877929688,
-     "AMZN": 259.5899963378906,
-     "GOOGL": 280.0
+     "AAPL": 335.4100036621094,
+     "MSFT": 448.6600036621094,
+     "NVDA": 136.6750030517578,
+     "AMZN": 264.8500061035156,
+     "GOOGL": 280.8800048828125
     },
     "meta": {
      "bought": true
@@ -280,5 +280,5 @@
   }
  },
  "ai_usage": {},
- "last_tick": "2026-12-18T09:26:13.543519+00:00"
+ "last_tick": "2026-12-18T15:56:09.800681+00:00"
 }
