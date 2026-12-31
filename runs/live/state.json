@@ -53,18 +53,18 @@
     "wins": 3,
     "losses": 4,
     "peak_total": 10043.19294303886,
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "day_start_total": 10041.643872317425,
     "trades_today": 0,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AZN.L": 138.8,
-     "SHEL.L": 38.945,
-     "HSBA.L": 12.264000244140625,
-     "ULVR.L": 51.1,
-     "BP.L": 5.7620001220703125
+     "AZN.L": 138.36,
+     "SHEL.L": 39.25,
+     "HSBA.L": 12.1656103515625,
+     "ULVR.L": 50.81,
+     "BP.L": 5.838480834960937
     },
     "meta": {}
    },
@@ -192,18 +192,18 @@
     "wins": 0,
     "losses": 0,
     "peak_total": 10088.307674330537,
-    "day": "2026-12-30",
-    "day_start_total": 9871.447712782685,
+    "day": "2026-12-31",
+    "day_start_total": 9878.51938270456,
     "trades_today": 0,
     "paused_today": false,
     "stopped": false,
     "status_note": "",
     "last_prices": {
-     "AZN.L": 138.8,
-     "SHEL.L": 38.945,
-     "HSBA.L": 12.264000244140625,
-     "ULVR.L": 51.1,
-     "BP.L": 5.7620001220703125
+     "AZN.L": 138.36,
+     "SHEL.L": 39.25,
+     "HSBA.L": 12.1656103515625,
+     "ULVR.L": 50.81,
+     "BP.L": 5.838480834960937
     },
     "meta": {
      "bought": true
@@ -266,5 +266,5 @@
   }
  },
  "ai_usage": {},
- "last_tick": "2026-12-30T10:34:30.278320+00:00"
+ "last_tick": "2026-12-31T10:37:27.912531+00:00"
 }
